@@ -67,18 +67,3 @@ _G.TargetStall = {
     {Name = "Phantaris", MinPrice = 25000, MaxHave = 5, ItemType = "Unlocks", Type = "Buying"},
     {Name = "Prialoura", MinPrice = 25000, MaxHave = 5, ItemType = "Unlocks", Type = "Buying"},
 }
-
-_G.ShadowMode = false
-_G.WardenMode = true
-
-local ShadowMode = _G.ShadowMode or false
-local WardenMode = _G.WardenMode or false
-
-local ArtifactTarget = 1000 
-
-if ShadowMode then
-    ArtifactTarget = ShadowPriceTarget
-elseif WardenMode then
-    ArtifactTarget = WardenPriceTarget
-end
-_G.ArtifactMinimumPrice = ArtifactTarget
