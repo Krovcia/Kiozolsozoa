@@ -7,7 +7,7 @@ _G.DeathPointTarget = 1200
 local ShadowPriceTarget = 1700
 local WardenPriceTarget = 1000
 _G.ShadowTarget = 2
-_G.WardenTarget = 4
+_G.WardenTarget = 100
 
 _G.Artifacttobuy = {
  {Name = "Akanthos",   Type = "Shadow"},
