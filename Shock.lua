@@ -1,4 +1,4 @@
-_G.NamaPengumpul = {"Khecfi", "Ryefia", "Yhefgi", "4", "5", "6"}
+_G.NamaPengumpul = {"Enazva", "Ryefia", "Yhefgi", "4", "5", "6"}
 _G.baseUrl = "https://script.google.com/macros/s/AKfycbzOz9wSicpCCvDB5ZQEC6tGFkhUNrBJeRc1FClhewJwCumAK0Umf5d3Msmd8Yhl7BlH/exec"
 
 _G.TargetMush = 1000000
